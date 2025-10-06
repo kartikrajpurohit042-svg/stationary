@@ -1,0 +1,218 @@
+/* Navbar Custom Styles */
+.navbar {
+  font-size: 18px;
+}
+
+.navbar-brand {
+  color: #e28d47 !important;
+  font-size: 24px;
+   font-family: 'Pacifico', cursive;
+  font-size: 32px;
+}
+.navbartitle{
+    font-family: 'Quicksand', sans-serif;
+  font-size: 18px;
+  color: #e28d47;
+  letter-spacing: 1px;
+}
+.nav-link {
+  color: #333 !important;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+   /* Home Section */
+    #home {
+      background: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') no-repeat center center/cover;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      color: white;
+    }
+    #home::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.5); /* Dark overlay */
+    }
+    .home-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+    .home-content h1 {
+      font-size: 3.5rem;
+      font-weight: bold;
+    }
+    .home-content p {
+      font-size: 1.2rem;
+      margin: 15px 0 30px;
+    }
+    /* shop section  */
+    #shop{
+     background: url('artboard-studio-c-KRSHct7Ho-unsplash.jpg') no-repeat center center/cover;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      color: white; 
+    }
+    .shop h2 {
+      /* font-weight: bold; */
+      margin-top: 150px;
+      /* text-align: center; */
+    }
+    .card {
+      border: none;
+      top: 25px;
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+    }
+    .card img {
+      border-radius: 12px 12px 0 0;
+      height: 320px;
+      object-fit: cover;
+    }
+    .price {
+      font-weight: bold;
+      color: #ff6600;
+    }
+
+
+    /* About Section */
+/* About Section with Animated Background */
+#about {
+  background: linear-gradient(120deg, #a1c4fd, #c2e9fb);
+  background-size: 200% 200%;
+  animation: gradientMove 8s ease infinite;
+  color: #333;
+  padding: 80px 0;
+}
+
+/* Gradient Animation */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Headings */
+#about h2 {
+  font-family: 'Poppins', sans-serif;
+  color: #004aad;
+  font-weight: 700;
+}
+
+/* Paragraph */
+#about p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #222;
+}
+
+/* Image */
+#about img {
+  border-radius: 15px;
+  transition: transform 0.4s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#about img:hover {
+  transform: scale(1.05);
+}
+
+/* List Items */
+#about ul li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+/* Button Styling */
+#about .btn-primary {
+  background: linear-gradient(90deg, #007bff, #00b4d8);
+  border: none;
+  border-radius: 30px;
+  padding: 10px 25px;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.4);
+}
+
+#about .btn-primary:hover {
+  background: linear-gradient(90deg, #00b4d8, #007bff);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.5);
+}
+
+   /* Contact Section */
+    #contact {
+      background: linear-gradient(135deg, #f8f9fa, #e3f2fd);
+      padding: 70px 0;
+    }
+
+    #contact h2 {
+      font-family: 'Poppins', sans-serif;
+      color: #007bff;
+      font-weight: 700;
+    }
+
+    #contact p {
+      color: #555;
+    }
+
+    #contact .card {
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    #contact .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    #contact .form-control {
+      border-radius: 10px;
+      box-shadow: none;
+      border: 1px solid #ccc;
+    }
+
+    #contact .btn-primary {
+      background-color: #007bff;
+      border: none;
+      border-radius: 30px;
+      padding: 10px 25px;
+      transition: 0.3s ease;
+    }
+
+    #contact .btn-primary:hover {
+      background-color: #0056b3;
+    }
+
+    #contact i {
+      color: #007bff;
+      font-size: 1.5rem;
+      margin-right: 15px;
+    }
+
+    .map-container {
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
